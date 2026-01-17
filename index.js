@@ -673,7 +673,7 @@ async function main() {
 
         // Initialize Gemini AI
         const genAI = new GoogleGenerativeAI(GEMINI_API_KEY);
-        model = genAI.getGenerativeModel({ model: 'gemini-2.0-flash' });
+        model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash' });
 
         // Initialize Telegram Bot
         bot = new TelegramBot(BOT_TOKEN, { polling: true });
